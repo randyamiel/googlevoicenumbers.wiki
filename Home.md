@@ -1,1 +1,1 @@
-Welcome to the googlevoicenumbers wiki!
+Created by Randall Amiel 
